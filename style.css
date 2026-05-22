@@ -1,0 +1,493 @@
+/* RESET & CSS VARIABLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+:root {
+    --sage-green: #7D8C82;       /* Warna Utama: Hijau Sage Lembut */
+    --sage-light: #F3F5F4;       /* Latar Belakang Kamar/Krem Dingin */
+    --pearl-white: #FCFAFA;      /* Putih Mutiara Bersih */
+    --gold-champagne: #D4AF37;   /* Warna Aksen Logam */
+    --charcoal-soft: #333835;    /* Teks Utama Sangat Nyaman Dibaca */
+    --muted-gray: #88908B;       /* Sub-teks */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--pearl-white);
+    color: var(--charcoal-soft);
+    overflow-x: hidden;
+}
+
+/* NAVBAR MODALITI BLUR EFFECT */
+.nail-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+.nail-navbar .brand-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.nail-navbar .brand-logo span {
+    color: var(--sage-green);
+    font-style: italic;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--charcoal-soft);
+    letter-spacing: 2px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold-champagne);
+}
+
+/* HERO: EDITORIAL MAGAZINE LAYOUT */
+.nail-hero {
+    min-height: 100vh;
+    padding: 140px 8% 80px 8%;
+    background-color: var(--sage-light);
+    display: flex;
+    align-items: center;
+}
+
+.hero-split-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+    width: 100%;
+}
+
+.tagline {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--muted-gray);
+    display: block;
+    margin-bottom: 20px;
+}
+
+.main-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 30px;
+}
+
+.main-title em {
+    color: var(--sage-green);
+}
+
+.lead-text {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #5E6661;
+    margin-bottom: 40px;
+    max-width: 550px;
+}
+
+.cta-gold-link {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-style: italic;
+    color: var(--charcoal-soft);
+    border-bottom: 1px solid var(--gold-champagne);
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+}
+
+.cta-gold-link:hover {
+    color: var(--sage-green);
+    padding-left: 8px;
+}
+
+/* Bingkai Foto Majalah */
+.editorial-frame {
+    position: relative;
+    padding: 15px;
+    border: 1px solid rgba(125, 140, 130, 0.3);
+}
+
+.editorial-frame img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.floating-accent-box {
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    background-color: var(--sage-green);
+    color: var(--pearl-white);
+    padding: 15px 25px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ASYMMETRIC GRID LAYOUT SECTION */
+.nail-menu-section {
+    padding: 120px 8%;
+    background-color: var(--pearl-white);
+}
+
+.centered-heading {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.centered-heading .subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 20px;
+    color: var(--gold-champagne);
+    margin-bottom: 10px;
+}
+
+.centered-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.asymmetric-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+}
+
+.nail-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.nail-row.reverse .nail-col-img {
+    grid-column: 2;
+}
+.nail-row.reverse .nail-col-text {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.nail-col-img img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    box-shadow: 20px 20px 0px var(--sage-light);
+}
+
+.item-number {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--muted-gray);
+    display: block;
+    margin-bottom: 15px;
+}
+
+.nail-col-text h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.item-description {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.item-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--sage-green);
+    display: block;
+}
+
+/* SECTION TILE INSTAGRAM LOOKBOOK (TERBARU) */
+.nail-gallery-section {
+    padding: 100px 8%;
+    background-color: var(--pearl-white);
+    border-top: 1px solid rgba(125, 140, 130, 0.1);
+}
+
+.instagram-style-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-tile {
+    position: relative;
+    overflow: hidden;
+    height: 300px;
+    background-color: var(--sage-light);
+}
+
+.gallery-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.tile-hover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(125, 140, 130, 0.75); /* Lapisan hijau transparan */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.tile-tag {
+    color: var(--pearl-white);
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border: 1px solid var(--pearl-white);
+    padding: 8px 20px;
+    transform: translateY(15px);
+    transition: transform 0.4s ease;
+}
+
+/* Efek Hover Estetik Majalah */
+.gallery-tile:hover img {
+    transform: scale(1.06);
+}
+
+.gallery-tile:hover .tile-hover-overlay {
+    opacity: 1;
+}
+
+.gallery-tile:hover .tile-tag {
+    transform: translateY(0);
+}
+
+/* MINIMALIST RESERVASI FORM SECTION */
+.nail-booking-section {
+    padding: 120px 8%;
+    background-color: var(--sage-light);
+}
+
+.form-card-center {
+    max-width: 750px;
+    margin: 0 auto;
+    background-color: var(--pearl-white);
+    padding: 60px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.03);
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.form-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.form-header p {
+    font-size: 14px;
+    color: var(--muted-gray);
+}
+
+.minimal-nail-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.input-line-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-line-group label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 500;
+    color: var(--muted-gray);
+}
+
+.input-line-group input, .input-line-group select {
+    padding: 12px 4px;
+    border: none;
+    border-bottom: 1px solid #D1D9D5;
+    background: transparent;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: var(--charcoal-soft);
+    transition: border-color 0.3s;
+}
+
+.input-line-group input:focus, .input-line-group select:focus {
+    outline: none;
+    border-bottom-color: var(--gold-champagne);
+}
+
+.input-flex-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.btn-submit-gold {
+    width: 100%;
+    padding: 16px;
+    background-color: var(--sage-green);
+    color: var(--pearl-white);
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 20px;
+}
+
+.btn-submit-gold:hover {
+    background-color: #65736A;
+}
+
+/* FINE-ART EDITORIAL FOOTER FOR OWNER */
+.nail-footer {
+    background-color: #272C29;
+    color: #DDE2DF;
+    padding: 80px 8% 40px 8%;
+}
+
+.footer-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+}
+
+.curator-card {
+    margin-bottom: 50px;
+}
+
+.curator-title {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--gold-champagne);
+    margin-bottom: 8px;
+}
+
+.curator-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-style: italic;
+    color: var(--pearl-white);
+    line-height: 1;
+}
+
+.divider-gold {
+    width: 80px;
+    height: 1px;
+    background-color: var(--gold-champagne);
+    margin: 0 auto 40px auto;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #838C87;
+}
+
+/* LAYOUT RESPONSIF MOBILE SCREEN */
+@media (max-width: 768px) {
+    .nail-navbar {
+        padding: 20px;
+    }
+    .nav-links {
+        gap: 20px;
+    }
+    .hero-split-grid, .nail-row {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .nail-row.reverse .nail-col-img, .nail-row.reverse .nail-col-text {
+        grid-column: auto;
+        grid-row: auto;
+    }
+    .instagram-style-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    .main-title {
+        font-size: 44px;
+    }
+    .input-flex-row {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .form-card-center {
+        padding: 30px 20px;
+    }
+    .curator-name {
+        font-size: 36px;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
